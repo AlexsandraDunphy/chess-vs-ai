@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+♟️ Chess vs AI
 
-## Getting Started
+Um jogo de xadrez com Inteligência Artificial desenvolvido com Next.js e chess.js, com foco em regras completas, heurística de decisão e experiência do usuário.
 
-First, run the development server:
+🔗 Demo: https://chess-vs-ai-psi.vercel.app/
+💻 Repositório: https://github.com/AlexsandraDunphy/chess-vs-ai
 
-```bash
+🚀 Tecnologias Utilizadas
+
+Next.js
+
+React
+
+TypeScript
+
+chess.js (validação completa das regras)
+
+react-chessboard
+
+Tailwind CSS
+
+Vercel (deploy)
+
+🎮 Funcionalidades
+
+✅ Validação completa das regras do xadrez
+
+✅ IA com múltiplos níveis de dificuldade
+
+✅ Heurística baseada em:
+
+Material das peças
+
+Situação de cheque
+
+Risco de perda de peça
+
+✅ Histórico de jogadas
+
+✅ Exportação de partidas em PGN
+
+✅ Interface responsiva
+
+✅ Botão de desfazer jogadas
+
+✅ Deploy contínuo
+
+🧠 Lógica da IA
+
+A IA foi implementada com três níveis:
+
+Fácil – movimentos aleatórios válidos
+
+Médio – prioriza capturas
+
+Difícil – heurística simples baseada em:
+
+Avaliação de material
+
+Penalização por possíveis capturas do oponente
+
+Bônus por cheque
+
+A avaliação de material utiliza valores clássicos:
+
+| Peça   | Valor |
+| ------ | ----- |
+| Peão   | 1     |
+| Cavalo | 3     |
+| Bispo  | 3     |
+| Torre  | 5     |
+| Rainha | 9     |
+
+🖥️ Como rodar localmente
+
+# Clonar repositório
+git clone https://github.com/AlexsandraDunphy/chess-vs-ai.git
+
+# Entrar na pasta
+cd chess-vs-ai
+
+# Instalar dependências
+npm install
+
+# Rodar projeto
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra no navegador:
+http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+🎯 Objetivo do Projeto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Este projeto foi desenvolvido para aprofundar conhecimentos em:
 
-## Learn More
+Modelagem de regras complexas de negócio
 
-To learn more about Next.js, take a look at the following resources:
+Manipulação de estado em aplicações React
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Implementação de lógica heurística
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Experiência do usuário
 
-## Deploy on Vercel
+Deploy e versionamento
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+📌 Próximas melhorias (roadmap)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+ Escolher lado (brancas ou pretas)
+
+ Destaque da última jogada
+
+ Indicador visual de capturas
+
+ Melhor heurística de avaliação
+
+ Modo multiplayer
+
+ 👩‍💻 Autora
+
+Alexsandra Dunphy
+🔗 https://github.com/AlexsandraDunphy
